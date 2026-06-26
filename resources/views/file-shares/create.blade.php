@@ -24,6 +24,7 @@
             <div class="card-body">
 
                 <form
+                    id="uploadForm"
                     action="{{ route('file-shares.store') }}"
                     method="POST"
                     enctype="multipart/form-data">
@@ -83,15 +84,16 @@
                     </div>
 
                     <div class="mb-3">
+
                         <label class="form-label">
                             ファイル
                         </label>
 
-                        <input
-                            type="file"
-                            name="files[]"
-                            class="form-control"
-                            multiple>
+                        <div
+                            id="dropzone"
+                            class="dropzone border rounded">
+                        </div>
+
                     </div>
 
                     <div class="text-end">

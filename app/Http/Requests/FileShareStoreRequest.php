@@ -35,8 +35,8 @@ class FileShareStoreRequest extends FormRequest
             'files' => ['required', 'array'],
 
             'files.*' => [
-                'required',
                 'file',
+                'max:102400',
             ],
         ];
     }

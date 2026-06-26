@@ -1,3 +1,16 @@
 
 @import 'bootstrap/dist/css/bootstrap.min.css';
 @import 'bootstrap-icons/font/bootstrap-icons.css';
+@import 'dropzone/dist/dropzone.css';
+
+.dropzone {
+    min-height: 250px;
+    border: 2px dashed #0d6efd;
+    background: #f8f9fa;
+    border-radius: 10px;
+}
+
+.dropzone:hover {
+    background: #eef5ff;
+}
+

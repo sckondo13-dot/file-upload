@@ -25,9 +25,15 @@
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
         <div class="container">
 
+            @auth
             <a class="navbar-brand" href="{{ route('file-shares.index') }}">
                 ファイル共有システム
             </a>
+            @else
+            <span class="navbar-brand">
+                ファイル共有システム
+            </span>
+            @endauth
 
             @auth
 

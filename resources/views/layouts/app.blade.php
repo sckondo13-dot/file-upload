@@ -27,11 +27,11 @@
 
             @auth
             <a class="navbar-brand" href="{{ route('file-shares.index') }}">
-                ファイル共有システム
+                髙橋興業 ファイル共有
             </a>
             @else
             <span class="navbar-brand">
-                ファイル共有システム
+                髙橋興業 ファイル共有
             </span>
             @endauth
 
